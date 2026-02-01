@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NexusAI — AI Employees for Your Business</title>
-    <meta name="description" content="We build AI employees that work 24/7 for a fraction of the cost. Automate email, scheduling, research, and more for your business.">
+    <title>Actual Agent — AI Receptionists &amp; Employees for Small Businesses</title>
+    <meta name="description" content="AI receptionists that answer every call, book appointments, and capture leads 24/7 — for a fraction of the cost of a hire. Built for dental offices, real estate, insurance, and more.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -508,6 +508,9 @@
             .pricing-card.featured { transform: scale(1); }
             .pricing-card:last-child { grid-column: 1 / -1; max-width: 400px; margin: 0 auto; }
         }
+        @media (max-width: 1024px) {
+            .explore-grid { grid-template-columns: repeat(2, 1fr) !important; }
+        }
         @media (max-width: 768px) {
             .nav-links { display: none; }
             .nav-cta .btn-secondary { display: none; }
@@ -551,7 +554,10 @@
     <a href="#services" onclick="closeMobile()">Services</a>
     <a href="#how-it-works" onclick="closeMobile()">How It Works</a>
     <a href="#pricing" onclick="closeMobile()">Pricing</a>
-    <a href="#faq" onclick="closeMobile()">FAQ</a>
+    <a href="demo/" onclick="closeMobile()">Demo</a>
+    <a href="dashboard/" onclick="closeMobile()">Dashboard</a>
+    <a href="roi/" onclick="closeMobile()">ROI Calculator</a>
+    <a href="compare/" onclick="closeMobile()">Compare</a>
     <a href="#contact" onclick="closeMobile()">Contact</a>
 </div>
 
@@ -560,13 +566,15 @@
     <div class="container">
         <a href="#" class="logo">
             <div class="logo-icon">⚡</div>
-            <span>NexusAI</span>
+            <span>Actual Agent</span>
         </a>
         <ul class="nav-links">
             <li><a href="#services">Services</a></li>
             <li><a href="#how-it-works">How It Works</a></li>
             <li><a href="#pricing">Pricing</a></li>
-            <li><a href="#faq">FAQ</a></li>
+            <li><a href="demo/">Demo</a></li>
+            <li><a href="roi/">ROI Calculator</a></li>
+            <li><a href="compare/">Compare</a></li>
         </ul>
         <div class="nav-cta">
             <a href="#contact" class="btn btn-secondary" style="padding: 10px 24px; font-size: 0.85rem;">Book a Call</a>
@@ -586,20 +594,20 @@
                     <span class="pulse"></span>
                     Now serving businesses nationwide
                 </div>
-                <h1>AI Employees That Work <span class="gradient-text">24/7</span> for a Fraction&nbsp;of&nbsp;the&nbsp;Cost</h1>
-                <p>We build intelligent AI agents that handle your email, scheduling, research, and lead generation — so you can focus on growing your business, not running it.</p>
+                <h1>An AI Receptionist That Answers Every Call <span class="gradient-text">24/7</span></h1>
+                <p>Stop losing customers to voicemail. Our AI receptionists answer calls, book appointments, capture leads, and handle after-hours emergencies — so you never miss another opportunity.</p>
                 <div class="hero-buttons">
                     <a href="#contact" class="btn btn-primary">Get Started Free →</a>
                     <a href="#how-it-works" class="btn btn-secondary">See How It Works</a>
                 </div>
                 <div class="hero-stats">
                     <div class="hero-stat">
-                        <h3>500+</h3>
-                        <p>Tasks Automated Daily</p>
+                        <h3>100%</h3>
+                        <p>Calls Answered</p>
                     </div>
                     <div class="hero-stat">
-                        <h3>87%</h3>
-                        <p>Time Saved on Avg</p>
+                        <h3>10x</h3>
+                        <p>Avg ROI for Clients</p>
                     </div>
                     <div class="hero-stat">
                         <h3>24/7</h3>
@@ -612,28 +620,28 @@
                     <div class="hero-card-header">
                         <div class="hero-card-dot" style="background:#22c55e;"></div>
                         <div class="hero-card-dot" style="background:var(--accent-blue);"></div>
-                        <span>AI Agent — Active</span>
+                        <span>AI Receptionist — Active</span>
                     </div>
                     <div class="task-list">
                         <div class="task">
-                            <div class="task-icon done">📧</div>
-                            Sorted 47 emails &amp; sent 12 replies
+                            <div class="task-icon done">📞</div>
+                            Answered call — booked new patient for Thursday
                             <span class="task-status done">Done</span>
                         </div>
                         <div class="task">
                             <div class="task-icon done">📅</div>
-                            Booked 3 client meetings for tomorrow
+                            Recovered missed appointment via text follow-up
                             <span class="task-status done">Done</span>
                         </div>
                         <div class="task">
-                            <div class="task-icon progress">🔍</div>
-                            Researching 25 new leads in Dallas area
-                            <span class="task-status progress">Running</span>
+                            <div class="task-icon progress">🚨</div>
+                            Handling after-hours emergency — triaging now
+                            <span class="task-status progress">Live</span>
                         </div>
                         <div class="task">
-                            <div class="task-icon progress">📊</div>
-                            Updating CRM with today's interactions
-                            <span class="task-status progress">Running</span>
+                            <div class="task-icon done">📋</div>
+                            Captured 3 new leads with full contact info
+                            <span class="task-status done">Done</span>
                         </div>
                     </div>
                 </div>
@@ -645,7 +653,7 @@
 <!-- Trust Bar -->
 <section class="trust">
     <div class="container">
-        <p>Trusted by businesses across industries</p>
+        <p>Built for businesses like yours</p>
         <div class="trust-logos">
             <span class="trust-logo">Real Estate</span>
             <span class="trust-logo">Law Firms</span>
@@ -662,40 +670,68 @@
     <div class="container">
         <div class="services-header reveal">
             <div class="section-label">What We Do</div>
-            <h2 class="section-title">Six AI Agents. <span class="gradient-text">Infinite Leverage.</span></h2>
-            <p class="section-subtitle">Each agent is custom-built for your workflow. They learn your preferences, follow your rules, and get smarter over time.</p>
+            <h2 class="section-title">Your AI Front Desk. <span class="gradient-text">Always On.</span></h2>
+            <p class="section-subtitle">A conversational AI receptionist custom-built for your business — answers calls, books appointments, and never lets a lead slip away.</p>
         </div>
         <div class="services-grid">
             <div class="service-card reveal">
-                <div class="service-icon">📧</div>
-                <h3>AI Email Management</h3>
-                <p>Your AI reads, prioritizes, drafts responses, and follows up — all in your voice. Never miss an important email or let leads go cold again.</p>
+                <div class="service-icon">📞</div>
+                <h3>24/7 Call Answering</h3>
+                <p>Every call answered instantly — no voicemail, no hold music, no missed opportunities. Your AI receptionist sounds natural and warm, day or night.</p>
             </div>
             <div class="service-card reveal">
                 <div class="service-icon">📅</div>
-                <h3>Scheduling Automation</h3>
-                <p>Intelligent calendar management that books meetings, resolves conflicts, sends reminders, and respects your availability — no back-and-forth needed.</p>
-            </div>
-            <div class="service-card reveal">
-                <div class="service-icon">🔍</div>
-                <h3>Customer Research</h3>
-                <p>Deep-dive research on prospects, competitors, and market trends. Get detailed profiles and insights delivered before every meeting.</p>
-            </div>
-            <div class="service-card reveal">
-                <div class="service-icon">📋</div>
-                <h3>Data Entry Automation</h3>
-                <p>Eliminate hours of manual data entry. Your AI agent extracts, validates, and inputs data across your systems with 99.5% accuracy.</p>
-            </div>
-            <div class="service-card reveal">
-                <div class="service-icon">📱</div>
-                <h3>Social Media Management</h3>
-                <p>Content creation, scheduling, engagement monitoring, and analytics — your AI handles your entire social presence across all platforms.</p>
+                <h3>Appointment Booking</h3>
+                <p>Books directly on your real calendar. Captures patient/client details, confirms the booking, and sends reminders — zero back-and-forth needed.</p>
             </div>
             <div class="service-card reveal">
                 <div class="service-icon">🎯</div>
-                <h3>Lead Generation</h3>
-                <p>AI-powered prospecting that identifies, qualifies, and enriches leads 24/7. Wake up every morning to a pipeline full of warm opportunities.</p>
+                <h3>Lead Capture &amp; Follow-Up</h3>
+                <p>Every caller's name, number, email, and reason for calling — captured automatically. Automated follow-ups recover missed appointments and cold leads.</p>
             </div>
+            <div class="service-card reveal">
+                <div class="service-icon">🚨</div>
+                <h3>After-Hours &amp; Emergency Triage</h3>
+                <p>Handles after-hours calls with real guidance — not "leave a message." Triages emergencies, provides helpful info, and books morning follow-ups.</p>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">💬</div>
+                <h3>SMS &amp; Text Support</h3>
+                <p>Responds to texts and web chats with the same warmth as phone calls. Appointment confirmations, reminders, and two-way conversations — all automated.</p>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">📊</div>
+                <h3>Performance Reports</h3>
+                <p>Weekly reports on calls answered, appointments booked, leads captured, and revenue recovered. See exactly what your AI employee is doing for your bottom line.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Explore Section -->
+<section style="position: relative; z-index: 1; padding: 0 0 80px;">
+    <div class="container">
+        <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;">
+            <a href="demo/" style="text-decoration:none; background: var(--glass); border: 1px solid var(--glass-border); border-radius: var(--radius); padding: 28px 24px; transition: all 0.3s ease; display: block;" onmouseover="this.style.transform='translateY(-4px)';this.style.borderColor='rgba(255,255,255,0.12)'" onmouseout="this.style.transform='';this.style.borderColor=''">
+                <div style="font-size: 1.8rem; margin-bottom: 12px;">🎙️</div>
+                <div style="font-size: 1rem; font-weight: 700; color: var(--text-primary); margin-bottom: 6px;">Live Demo</div>
+                <div style="font-size: 0.85rem; color: var(--text-secondary);">Talk to an AI receptionist right now →</div>
+            </a>
+            <a href="dashboard/" style="text-decoration:none; background: var(--glass); border: 1px solid var(--glass-border); border-radius: var(--radius); padding: 28px 24px; transition: all 0.3s ease; display: block;" onmouseover="this.style.transform='translateY(-4px)';this.style.borderColor='rgba(255,255,255,0.12)'" onmouseout="this.style.transform='';this.style.borderColor=''">
+                <div style="font-size: 1.8rem; margin-bottom: 12px;">📊</div>
+                <div style="font-size: 1rem; font-weight: 700; color: var(--text-primary); margin-bottom: 6px;">Dashboard Preview</div>
+                <div style="font-size: 0.85rem; color: var(--text-secondary);">See your AI employee's analytics →</div>
+            </a>
+            <a href="roi/" style="text-decoration:none; background: var(--glass); border: 1px solid var(--glass-border); border-radius: var(--radius); padding: 28px 24px; transition: all 0.3s ease; display: block;" onmouseover="this.style.transform='translateY(-4px)';this.style.borderColor='rgba(255,255,255,0.12)'" onmouseout="this.style.transform='';this.style.borderColor=''">
+                <div style="font-size: 1.8rem; margin-bottom: 12px;">💰</div>
+                <div style="font-size: 1rem; font-weight: 700; color: var(--text-primary); margin-bottom: 6px;">ROI Calculator</div>
+                <div style="font-size: 0.85rem; color: var(--text-secondary);">Calculate your savings →</div>
+            </a>
+            <a href="compare/" style="text-decoration:none; background: var(--glass); border: 1px solid var(--glass-border); border-radius: var(--radius); padding: 28px 24px; transition: all 0.3s ease; display: block;" onmouseover="this.style.transform='translateY(-4px)';this.style.borderColor='rgba(255,255,255,0.12)'" onmouseout="this.style.transform='';this.style.borderColor=''">
+                <div style="font-size: 1.8rem; margin-bottom: 12px;">⚡</div>
+                <div style="font-size: 1rem; font-weight: 700; color: var(--text-primary); margin-bottom: 6px;">Why Us?</div>
+                <div style="font-size: 0.85rem; color: var(--text-secondary);">See the comparison →</div>
+            </a>
         </div>
     </div>
 </section>
@@ -717,7 +753,7 @@
             <div class="step reveal">
                 <div class="step-number">2</div>
                 <h3>Custom Build</h3>
-                <p>Our team builds and trains your AI agents on your specific processes, tools, and communication style. Fully tailored — no cookie-cutter templates.</p>
+                <p>We configure your AI receptionist using industry-proven frameworks, then customize it to your exact business — your services, your pricing, your voice.</p>
             </div>
             <div class="step reveal">
                 <div class="step-number">3</div>
@@ -734,18 +770,20 @@
         <div class="pricing-header reveal">
             <div class="section-label">Pricing</div>
             <h2 class="section-title">Simple Pricing. <span class="gradient-text">Massive ROI.</span></h2>
-            <p class="section-subtitle">Every plan pays for itself within the first month. Most clients save 20+ hours per week.</p>
+            <p class="section-subtitle">Every plan pays for itself within the first month. Most clients see 10x+ return on investment.</p>
         </div>
         <div class="pricing-grid">
             <div class="pricing-card reveal">
                 <div class="pricing-tier">Starter</div>
                 <div class="pricing-price">$497<span>/mo</span></div>
-                <p class="pricing-desc">Perfect for solopreneurs and small teams getting started with AI automation.</p>
+                <p class="pricing-desc">Perfect for solo practices and small businesses ready to stop missing calls.</p>
                 <ul class="pricing-features">
-                    <li>2 AI agents</li>
-                    <li>Email management</li>
-                    <li>Scheduling automation</li>
-                    <li>Up to 500 tasks/month</li>
+                    <li>Up to 200 inbound calls/mo</li>
+                    <li>Up to 500 outbound texts/mo</li>
+                    <li>Appointment booking</li>
+                    <li>Lead capture</li>
+                    <li>After-hours coverage</li>
+                    <li>Emergency triage</li>
                     <li>Email support</li>
                     <li>Weekly performance reports</li>
                 </ul>
@@ -754,14 +792,15 @@
             <div class="pricing-card featured reveal">
                 <div class="pricing-tier">Growth</div>
                 <div class="pricing-price">$997<span>/mo</span></div>
-                <p class="pricing-desc">For growing businesses that want full automation across multiple workflows.</p>
+                <p class="pricing-desc">For growing practices that want full coverage and automated follow-ups.</p>
                 <ul class="pricing-features">
-                    <li>4 AI agents</li>
+                    <li>Up to 500 inbound calls/mo</li>
+                    <li>Up to 2,000 outbound texts/mo</li>
                     <li>Everything in Starter</li>
-                    <li>Lead generation</li>
-                    <li>Social media management</li>
-                    <li>Up to 2,000 tasks/month</li>
-                    <li>Priority Slack support</li>
+                    <li>Advanced follow-up sequences</li>
+                    <li>CRM integration</li>
+                    <li>Custom voice &amp; personality</li>
+                    <li>Priority support</li>
                     <li>Bi-weekly strategy calls</li>
                 </ul>
                 <a href="#contact" class="btn btn-primary">Get Started</a>
@@ -769,15 +808,15 @@
             <div class="pricing-card reveal">
                 <div class="pricing-tier">Enterprise</div>
                 <div class="pricing-price">$2,497<span>/mo</span></div>
-                <p class="pricing-desc">For teams that want to fully replace repetitive roles with AI-powered workflows.</p>
+                <p class="pricing-desc">For multi-location practices and businesses that need unlimited coverage.</p>
                 <ul class="pricing-features">
-                    <li>6 AI agents (full suite)</li>
+                    <li>Unlimited inbound calls</li>
+                    <li>Unlimited outbound texts</li>
                     <li>Everything in Growth</li>
+                    <li>Multi-location support</li>
                     <li>Custom integrations</li>
-                    <li>Unlimited tasks</li>
                     <li>Dedicated account manager</li>
                     <li>24/7 priority support</li>
-                    <li>Custom AI training</li>
                     <li>Weekly strategy calls</li>
                 </ul>
                 <a href="#contact" class="btn btn-secondary">Contact Sales</a>
@@ -792,7 +831,7 @@
         <div class="faq-header reveal">
             <div class="section-label">FAQ</div>
             <h2 class="section-title">Got Questions? <span class="gradient-text">We've Got Answers.</span></h2>
-            <p class="section-subtitle">Everything you need to know about working with NexusAI.</p>
+            <p class="section-subtitle">Everything you need to know about working with Actual Agent.</p>
         </div>
         <div class="faq-list">
             <div class="faq-item reveal">
@@ -806,11 +845,11 @@
             </div>
             <div class="faq-item reveal">
                 <button class="faq-question">
-                    Will the AI sound like me?
+                    Will the AI sound like my business?
                     <svg class="faq-chevron" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"/></svg>
                 </button>
                 <div class="faq-answer">
-                    <div class="faq-answer-inner">Absolutely. We train your AI agents on your communication style, tone, and preferences. Clients, leads, and partners won't be able to tell the difference. You approve all templates before they go live.</div>
+                    <div class="faq-answer-inner">Absolutely. We train your AI receptionist on your services, your pricing, your team, and your communication style. Callers and patients won't be able to tell the difference — it sounds like someone who works at your front desk. You review everything before it goes live.</div>
                 </div>
             </div>
             <div class="faq-item reveal">
@@ -828,7 +867,7 @@
                     <svg class="faq-chevron" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"/></svg>
                 </button>
                 <div class="faq-answer">
-                    <div class="faq-answer-inner">100%. We use enterprise-grade encryption, SOC 2 compliant infrastructure, and never share your data with third parties. Your data stays yours — always. We can also sign custom NDAs and BAAs for healthcare and legal clients.</div>
+                    <div class="faq-answer-inner">Absolutely. We use enterprise-grade encryption and never share your data with third parties. Your data stays yours — always. For healthcare practices, we follow industry best practices for data security and can sign BAAs upon request.</div>
                 </div>
             </div>
             <div class="faq-item reveal">
@@ -846,7 +885,7 @@
                     <svg class="faq-chevron" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"/></svg>
                 </button>
                 <div class="faq-answer">
-                    <div class="faq-answer-inner">That's what we're best at. Every AI agent we build is customized to your specific business. Book a discovery call and we'll design a solution that fits your exact needs — no cookie-cutter approaches.</div>
+                    <div class="faq-answer-inner">That's what we're best at. Every AI receptionist starts from an industry-proven framework, then gets fully customized to your specific business. Book a discovery call and we'll design a solution that fits your exact needs.</div>
                 </div>
             </div>
         </div>
@@ -858,8 +897,8 @@
     <div class="container">
         <div class="cta-box reveal">
             <div class="section-label">Get Started</div>
-            <h2 class="section-title">Ready to Hire Your First <span class="gradient-text">AI Employee?</span></h2>
-            <p class="section-subtitle">Join hundreds of businesses saving 20+ hours every week. Drop your email and we'll schedule a free discovery call.</p>
+            <h2 class="section-title">Ready to Stop Missing <span class="gradient-text">Calls?</span></h2>
+            <p class="section-subtitle">Your AI receptionist can be live in 48 hours. Drop your email and we'll schedule a free discovery call.</p>
             <form class="contact-form" id="contactForm">
                 <input type="text" name="name" placeholder="Your name" required>
                 <input type="email" name="email" placeholder="you@company.com" required>
@@ -877,7 +916,7 @@
             <div class="footer-left">
                 <a href="#" class="logo" style="margin-bottom: 8px;">
                     <div class="logo-icon">⚡</div>
-                    <span>NexusAI</span>
+                    <span>Actual Agent</span>
                 </a>
                 <p>Based in Frisco, TX — serving businesses nationwide.</p>
             </div>
@@ -889,7 +928,7 @@
             </div>
         </div>
         <div style="text-align: center; margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--border);">
-            <p style="font-size: 0.8rem; color: var(--text-muted);">© 2026 NexusAI. All rights reserved.</p>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">© 2026 Actual Agent. All rights reserved.</p>
         </div>
     </div>
 </footer>
